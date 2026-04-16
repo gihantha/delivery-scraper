@@ -1,0 +1,11 @@
+# Core dependencies
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Web scraping (if you add Playwright scraping later)
+playwright==1.40.0
+beautifulsoup4==4.12.2
+
+# Utilities
+schedule==1.2.0
+loguru==0.7.2
