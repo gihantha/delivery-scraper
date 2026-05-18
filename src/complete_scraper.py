@@ -90,7 +90,7 @@ def main():
         print("  echo 'your_token_here' > .token")
         sys.exit(1)
     
-    print("Starting Koombiyo Lead Scraper")
+    print("Starting Lead Scraper")
     print("-" * 40)
     
     for seller in SELLERS:
